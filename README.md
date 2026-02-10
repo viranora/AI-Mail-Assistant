@@ -60,7 +60,6 @@ This project utilizes a **Hybrid Architecture** to overcome the limitations of p
 
 ## 📂 Project Structure
 
-```text
 AI-Mail-Assistant/
 ├── app.py              # Streamlit Frontend Application
 ├── assistant.py        # Core Logic (ML Class & Rules)
